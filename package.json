@@ -1,0 +1,7 @@
+{
+  "name": "v12-test",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node exploit.js"
+  }
+}
